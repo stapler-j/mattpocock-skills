@@ -42,6 +42,9 @@ This page covers the mechanism. The wrapper skills' pages answer the questions p
 
 ## Common questions
 
+**What if my choice depends on how much work it takes?**
+You can agree on a provisional decision. For example, you might want drafts to sync across devices if the existing service can store them, but accept local drafts if sync needs a new service. The agent checks what it can, explains the extra benefit and cost, and carries the agreed condition into the plan. If later evidence falls outside that agreement, only the affected choices come back to you.
+
 **Can I go back to one question at a time?**
 Yes, and a large part of the audience does. Add this to your global `CLAUDE.md`:
 
